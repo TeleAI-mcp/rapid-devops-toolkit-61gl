@@ -1,2 +1,3 @@
-# rapid-devops-toolkit-61gl
-Automated issue comment bot repository
+# Rapid Devops Toolkit 61Gl
+
+Automated issue comment bot repository.
